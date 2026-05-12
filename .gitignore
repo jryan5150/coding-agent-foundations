@@ -1,0 +1,24 @@
+# Windows download metadata (NTFS Alternate Data Streams)
+*:Zone.Identifier
+
+# OS cruft
+.DS_Store
+Thumbs.db
+*~
+.swp
+*.swo
+
+# Editor
+.vscode/
+.idea/
+*.iml
+
+# Local scratch / drafts (not part of the published scaffold)
+SCRATCH.md
+DRAFT_*.md
+NOTES.local.md
+
+# Anything personal that apprentices might accidentally drop here while exploring
+*.local.md
+~/IDENTITY.md
+*.local/
